@@ -734,6 +734,7 @@ require('lazy').setup({
   { -- Highlight, edit, and navigate code
     'nvim-treesitter/nvim-treesitter',
     build = ':TSUpdate',
+    cond = not vim.g.vscode,
     opts = {
       ensure_installed = { 'bash', 'c', 'cpp', 'c_sharp', 'html', 'lua', 'luadoc', 'markdown', 'vim', 'vimdoc' },
       -- Autoinstall languages that are not installed
